@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Fence
+## Notes: Sells your grey items and repairs your gear when you open a vendor. Alt+right-click an item in your bags to keep it: the add-on then stops a vendor sale and a delete of that item. Type /fence for the options.
+## Author: Cody
+## Version: 0.1.0
+## OptionalDeps: Baganator
+## SavedVariables: FenceDB
+
+Core.lua
+Fence.lua
